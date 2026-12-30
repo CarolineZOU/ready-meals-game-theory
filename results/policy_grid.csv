@@ -1,0 +1,57 @@
+strict_fine,trust,predicted,simulated
+1.5,0.0,no upgrade,no upgrade
+1.5,0.05,no upgrade,no upgrade
+1.5,0.1,no upgrade,no upgrade
+1.5,0.15,no upgrade,no upgrade
+1.5,0.25,no upgrade,no upgrade
+1.5,0.3,no upgrade,no upgrade
+1.5,0.35,no upgrade,no upgrade
+1.6,0.0,no upgrade,no upgrade
+1.6,0.05,no upgrade,no upgrade
+1.6,0.1,no upgrade,no upgrade
+1.6,0.15,no upgrade,no upgrade
+1.6,0.25,no upgrade,no upgrade
+1.6,0.3,no upgrade,no upgrade
+1.6,0.35,no upgrade,no upgrade
+1.8,0.0,cycles,cycles
+1.8,0.05,cycles,cycles
+1.8,0.1,cycles,cycles
+1.8,0.15,cycles,cycles
+1.8,0.25,settles,settles
+1.8,0.3,settles,settles
+1.8,0.35,settles,settles
+2.0,0.0,cycles,cycles
+2.0,0.05,cycles,cycles
+2.0,0.1,cycles,cycles
+2.0,0.15,cycles,cycles
+2.0,0.25,settles,settles
+2.0,0.3,settles,settles
+2.0,0.35,settles,settles
+2.25,0.0,cycles,cycles
+2.25,0.05,cycles,cycles
+2.25,0.1,cycles,cycles
+2.25,0.15,cycles,cycles
+2.25,0.25,settles,settles
+2.25,0.3,settles,settles
+2.25,0.35,settles,settles
+2.5,0.0,cycles,cycles
+2.5,0.05,cycles,cycles
+2.5,0.1,cycles,cycles
+2.5,0.15,cycles,cycles
+2.5,0.25,settles,settles
+2.5,0.3,settles,settles
+2.5,0.35,settles,settles
+2.75,0.0,cycles,cycles
+2.75,0.05,cycles,cycles
+2.75,0.1,cycles,cycles
+2.75,0.15,cycles,cycles
+2.75,0.25,settles,settles
+2.75,0.3,settles,settles
+2.75,0.35,settles,settles
+3.0,0.0,cycles,cycles
+3.0,0.05,cycles,cycles
+3.0,0.1,cycles,cycles
+3.0,0.15,cycles,cycles
+3.0,0.25,settles,settles
+3.0,0.3,settles,settles
+3.0,0.35,settles,settles

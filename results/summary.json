@@ -1,0 +1,32 @@
+{
+  "balance_point": {
+    "strict": 0.826,
+    "upgrade": 0.692
+  },
+  "cycle_range": {
+    "strict": [
+      0.671,
+      0.93
+    ],
+    "upgrade": [
+      0.515,
+      0.837
+    ]
+  },
+  "cycle_length": 56.4,
+  "trust_needed": 0.2,
+  "fine_needed": 1.7,
+  "price_ceiling": 1.617,
+  "policy_grid": {
+    "settings": 56,
+    "mismatches": 0
+  },
+  "with_random_switching_0.001": {
+    "final": [
+      0.992,
+      0.829,
+      0.685
+    ],
+    "upgrade_range_last_500": 0.0
+  }
+}
